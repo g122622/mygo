@@ -297,15 +297,14 @@ type engine struct {
 	// change of it draws a frame.
 	windowFocused, focusRead bool
 	// toasts are the toasts the window holds, oldest first, and
-	// toastList those showing, as ToastViewportBase gives them; their time
-	// stops while toastsPaused. A viewport of them was built in the pass
+	// toastList those showing, as ToastViewportBase gives them. A
+	// viewport of them was built in the pass
 	// toastPass of the frame toastFrame.
-	toasts       []toast
-	nextToast    uint64
-	toastList    []Toast
-	toastsPaused bool
-	toastFrame   uint64
-	toastPass    int
+	toasts     []toast
+	nextToast  uint64
+	toastList  []Toast
+	toastFrame uint64
+	toastPass  int
 	// mods are the modifiers of the last pointer event.
 	mods Modifiers
 
